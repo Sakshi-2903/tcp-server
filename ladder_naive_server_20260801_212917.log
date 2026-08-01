@@ -1,0 +1,105 @@
+===============================================
+ladder run: naive_server (pid 4866)
+date      : Sat Aug  1 21:29:17 UTC 2026
+kernel    : 6.10.14-linuxkit
+nproc     : 4   ulimit -n: 65535   ulimit -s: 1024
+duration  : 10s   client threads: 4   payload: 64B
+===============================================
+
+--- connections = 100 -------------------------
+connecting 100 conns over 4 threads to 127.0.0.1:9000 for 10s (64B payload)
+  [server mid-run] VmRSS:	    4704 kB Threads:	103 
+
+--- results ---------------------------------
+connections established : 100 / 100
+requests completed      : 306045
+errors / drops          : 0
+elapsed                 : 10.03 s
+throughput              : 30502 req/s
+latency p50             :     31.8 us
+latency p95             :    319.7 us
+latency p99             :   1143.2 us
+latency max             : 179381.5 us
+---------------------------------------------
+
+--- connections = 250 -------------------------
+connecting 250 conns over 4 threads to 127.0.0.1:9000 for 10s (64B payload)
+  [server mid-run] VmRSS:	    6620 kB Threads:	253 
+
+--- results ---------------------------------
+connections established : 250 / 250
+requests completed      : 190440
+errors / drops          : 0
+elapsed                 : 10.10 s
+throughput              : 18849 req/s
+latency p50             :     37.7 us
+latency p95             :    427.3 us
+latency p99             :   2577.1 us
+latency max             : 239527.5 us
+---------------------------------------------
+
+--- connections = 500 -------------------------
+connecting 500 conns over 4 threads to 127.0.0.1:9000 for 10s (64B payload)
+  [server mid-run] VmRSS:	    9884 kB Threads:	503 
+
+--- results ---------------------------------
+connections established : 500 / 500
+requests completed      : 145360
+errors / drops          : 0
+elapsed                 : 10.23 s
+throughput              : 14213 req/s
+latency p50             :     31.8 us
+latency p95             :    593.6 us
+latency p99             :   5634.8 us
+latency max             : 219358.4 us
+---------------------------------------------
+
+--- connections = 1000 -------------------------
+connecting 1000 conns over 4 threads to 127.0.0.1:9000 for 10s (64B payload)
+  [server mid-run] VmRSS:	   15996 kB Threads:	1003 
+
+--- results ---------------------------------
+connections established : 1000 / 1000
+requests completed      : 284208
+errors / drops          : 0
+elapsed                 : 11.37 s
+throughput              : 24990 req/s
+latency p50             :     31.9 us
+latency p95             :    328.3 us
+latency p99             :   1928.9 us
+latency max             : 183192.8 us
+---------------------------------------------
+
+--- connections = 1500 -------------------------
+connecting 1500 conns over 4 threads to 127.0.0.1:9000 for 10s (64B payload)
+  [server mid-run] VmRSS:	   22312 kB Threads:	1503 
+
+--- results ---------------------------------
+connections established : 1500 / 1500
+requests completed      : 245184
+errors / drops          : 0
+elapsed                 : 13.32 s
+throughput              : 18401 req/s
+latency p50             :     34.6 us
+latency p95             :    368.7 us
+latency p99             :   3139.5 us
+latency max             : 176215.3 us
+---------------------------------------------
+
+--- connections = 2000 -------------------------
+connecting 2000 conns over 4 threads to 127.0.0.1:9000 for 10s (64B payload)
+  [server mid-run] VmRSS:	   28312 kB Threads:	2003 
+
+--- results ---------------------------------
+connections established : 2000 / 2000
+requests completed      : 225990
+errors / drops          : 0
+elapsed                 : 13.04 s
+throughput              : 17330 req/s
+latency p50             :     33.6 us
+latency p95             :    401.7 us
+latency p99             :   4087.1 us
+latency max             : 162804.8 us
+---------------------------------------------
+
+done. results saved to ladder_naive_server_20260801_212917.log

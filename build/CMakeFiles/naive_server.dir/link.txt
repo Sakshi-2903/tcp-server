@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 -g -Wall -Wextra CMakeFiles/naive_server.dir/src/naive_server.cpp.o -o naive_server 

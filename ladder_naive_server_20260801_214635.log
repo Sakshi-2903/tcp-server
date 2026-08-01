@@ -1,0 +1,10 @@
+===============================================
+ladder: naive_server (pid 11785)   Sat Aug  1 21:46:36 UTC 2026
+kernel: 6.10.14-linuxkit  nproc: 4
+ulimit -n: 65535   ulimit -s: 1024
+warmup 3s, measure 10s, 4 client threads,
+64B payload, 2 repeats, rungs: 4000 6000
+===============================================
+
+### conns=4000  repeat=1/2 ###
+4000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B

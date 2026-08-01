@@ -1,0 +1,81 @@
+===============================================
+ladder: naive_server (pid 59603)   Sat Aug  1 21:47:23 UTC 2026
+kernel: 6.10.14-linuxkit  nproc: 4
+ulimit -n: 65535   ulimit -s: 1024
+warmup 3s, measure 10s, 4 client threads,
+64B payload, 2 repeats, rungs: 4000 6000
+===============================================
+
+### conns=4000  repeat=1/2 ###
+4000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 4000 / 4000
+connect phase           : 6644.2 ms  (602 conns/s)
+requests (measured)     : 379131
+errors / drops          : 0
+measure window          : 10 s   (total run 20.0 s)
+throughput              : 37913 req/s
+latency p50             :     34.8 us
+latency p95             :    279.5 us
+latency p99             :   1176.9 us
+latency p999            :   6034.8 us
+latency max             :  85464.6 us
+---------------------------------------------
+server peak             : peak threads=4002  peak VmRSS=52960 kB (51.7 MB)  peak VmSize=5627004 kB (5.37 GB)
+
+### conns=4000  repeat=2/2 ###
+4000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 4000 / 4000
+connect phase           : 6350.9 ms  (630 conns/s)
+requests (measured)     : 417112
+errors / drops          : 0
+measure window          : 10 s   (total run 19.8 s)
+throughput              : 41711 req/s
+latency p50             :     34.0 us
+latency p95             :    252.5 us
+latency p99             :   1103.2 us
+latency p999            :   5854.7 us
+latency max             : 164898.4 us
+---------------------------------------------
+server peak             : peak threads=4002  peak VmRSS=53080 kB (51.8 MB)  peak VmSize=6152320 kB (5.87 GB)
+
+### conns=6000  repeat=1/2 ###
+6000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 6000 / 6000
+connect phase           : 10614.0 ms  (565 conns/s)
+requests (measured)     : 265016
+errors / drops          : 0
+measure window          : 10 s   (total run 24.3 s)
+throughput              : 26502 req/s
+latency p50             :     35.2 us
+latency p95             :    357.7 us
+latency p99             :   2314.3 us
+latency p999            :  10413.0 us
+latency max             : 119030.2 us
+---------------------------------------------
+server peak             : peak threads=6002  peak VmRSS=77772 kB (75.9 MB)  peak VmSize=8209112 kB (7.83 GB)
+
+### conns=6000  repeat=2/2 ###
+6000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 6000 / 6000
+connect phase           : 8695.6 ms  (690 conns/s)
+requests (measured)     : 212101
+errors / drops          : 0
+measure window          : 10 s   (total run 22.5 s)
+throughput              : 21210 req/s
+latency p50             :     37.4 us
+latency p95             :    466.6 us
+latency p99             :   2319.8 us
+latency p999            :  13993.8 us
+latency max             :  86994.5 us
+---------------------------------------------
+server peak             : peak threads=6002  peak VmRSS=77928 kB (76.1 MB)  peak VmSize=8209112 kB (7.83 GB)
+
+done -> ladder_naive_server_20260801_214723.log

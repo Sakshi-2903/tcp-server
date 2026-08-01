@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 -g -Wall -Wextra CMakeFiles/bench_client.dir/src/bench_client.cpp.o -o bench_client 

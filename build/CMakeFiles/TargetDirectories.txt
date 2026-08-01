@@ -1,0 +1,4 @@
+/workspaces/tcp-server/build/CMakeFiles/naive_server.dir
+/workspaces/tcp-server/build/CMakeFiles/bench_client.dir
+/workspaces/tcp-server/build/CMakeFiles/edit_cache.dir
+/workspaces/tcp-server/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,333 @@
+===============================================
+ladder: naive_server (pid 11785)   Sat Aug  1 21:36:57 UTC 2026
+kernel: 6.10.14-linuxkit  nproc: 4
+ulimit -n: 65535   ulimit -s: 1024
+warmup 3s, measure 10s, 4 client threads,
+64B payload, 3 repeats per rung
+===============================================
+
+### conns=100  repeat=1/3 ###
+100 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 100 / 100
+connect phase           : 15.8 ms  (6311 conns/s)
+requests (measured)     : 559087
+errors / drops          : 0
+measure window          : 10 s   (total run 13.0 s)
+throughput              : 55909 req/s
+latency p50             :     29.2 us
+latency p95             :    139.6 us
+latency p99             :    506.2 us
+latency p999            :   5789.5 us
+latency max             : 124909.4 us
+---------------------------------------------
+server mid-run          : VmRSS:	    4700 kB Threads:	102 
+
+### conns=100  repeat=2/3 ###
+100 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 100 / 100
+connect phase           : 13.9 ms  (7190 conns/s)
+requests (measured)     : 585900
+errors / drops          : 0
+measure window          : 10 s   (total run 13.0 s)
+throughput              : 58590 req/s
+latency p50             :     28.9 us
+latency p95             :    124.1 us
+latency p99             :    500.7 us
+latency p999            :   5563.4 us
+latency max             : 148123.5 us
+---------------------------------------------
+server mid-run          : VmRSS:	    5080 kB Threads:	102 
+
+### conns=100  repeat=3/3 ###
+100 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 100 / 100
+connect phase           : 2.2 ms  (45999 conns/s)
+requests (measured)     : 580961
+errors / drops          : 0
+measure window          : 10 s   (total run 13.0 s)
+throughput              : 58096 req/s
+latency p50             :     29.0 us
+latency p95             :    112.6 us
+latency p99             :    463.4 us
+latency p999            :   5871.5 us
+latency max             : 130946.7 us
+---------------------------------------------
+server mid-run          : VmRSS:	    5056 kB Threads:	102 
+
+### conns=500  repeat=1/3 ###
+500 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 500 / 500
+connect phase           : 278.6 ms  (1795 conns/s)
+requests (measured)     : 509951
+errors / drops          : 0
+measure window          : 10 s   (total run 13.4 s)
+throughput              : 50995 req/s
+latency p50             :     30.7 us
+latency p95             :    125.7 us
+latency p99             :    759.3 us
+latency p999            :   6619.0 us
+latency max             : 130654.2 us
+---------------------------------------------
+server mid-run          : VmRSS:	    9900 kB Threads:	502 
+
+### conns=500  repeat=2/3 ###
+500 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 500 / 500
+connect phase           : 81.4 ms  (6141 conns/s)
+requests (measured)     : 537943
+errors / drops          : 0
+measure window          : 10 s   (total run 13.1 s)
+throughput              : 53794 req/s
+latency p50             :     30.6 us
+latency p95             :    162.2 us
+latency p99             :    630.3 us
+latency p999            :   5392.2 us
+latency max             : 148027.8 us
+---------------------------------------------
+server mid-run          : VmRSS:	    9880 kB Threads:	502 
+
+### conns=500  repeat=3/3 ###
+500 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 500 / 500
+connect phase           : 92.3 ms  (5415 conns/s)
+requests (measured)     : 510518
+errors / drops          : 0
+measure window          : 10 s   (total run 13.2 s)
+throughput              : 51052 req/s
+latency p50             :     30.8 us
+latency p95             :    169.5 us
+latency p99             :    598.4 us
+latency p999            :   5769.5 us
+latency max             : 164031.8 us
+---------------------------------------------
+server mid-run          : VmRSS:	    9988 kB Threads:	502 
+
+### conns=1000  repeat=1/3 ###
+1000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 1000 / 1000
+connect phase           : 1204.2 ms  (830 conns/s)
+requests (measured)     : 530852
+errors / drops          : 0
+measure window          : 10 s   (total run 14.5 s)
+throughput              : 53085 req/s
+latency p50             :     30.4 us
+latency p95             :    146.5 us
+latency p99             :    603.5 us
+latency p999            :   5822.0 us
+latency max             : 178335.4 us
+---------------------------------------------
+server mid-run          : VmRSS:	   15980 kB Threads:	1002 
+
+### conns=1000  repeat=2/3 ###
+1000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 1000 / 1000
+connect phase           : 1147.9 ms  (871 conns/s)
+requests (measured)     : 510773
+errors / drops          : 0
+measure window          : 10 s   (total run 14.4 s)
+throughput              : 51077 req/s
+latency p50             :     30.9 us
+latency p95             :    149.2 us
+latency p99             :    638.7 us
+latency p999            :   6196.9 us
+latency max             : 116269.7 us
+---------------------------------------------
+server mid-run          : VmRSS:	   16016 kB Threads:	1002 
+
+### conns=1000  repeat=3/3 ###
+1000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 1000 / 1000
+connect phase           : 1116.0 ms  (896 conns/s)
+requests (measured)     : 506294
+errors / drops          : 0
+measure window          : 10 s   (total run 14.4 s)
+throughput              : 50629 req/s
+latency p50             :     30.6 us
+latency p95             :    170.5 us
+latency p99             :    762.4 us
+latency p999            :   5937.1 us
+latency max             :  92540.8 us
+---------------------------------------------
+server mid-run          : VmRSS:	   15944 kB Threads:	1002 
+
+### conns=2000  repeat=1/3 ###
+2000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 2000 / 2000
+connect phase           : 3474.9 ms  (576 conns/s)
+requests (measured)     : 460722
+errors / drops          : 0
+measure window          : 10 s   (total run 17.0 s)
+throughput              : 46072 req/s
+latency p50             :     31.5 us
+latency p95             :    191.7 us
+latency p99             :    807.7 us
+latency p999            :   6405.7 us
+latency max             : 100896.1 us
+---------------------------------------------
+server mid-run          : VmRSS:	   28288 kB Threads:	2002 
+
+### conns=2000  repeat=2/3 ###
+2000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 2000 / 2000
+connect phase           : 3168.5 ms  (631 conns/s)
+requests (measured)     : 373055
+errors / drops          : 0
+measure window          : 10 s   (total run 16.5 s)
+throughput              : 37306 req/s
+latency p50             :     32.3 us
+latency p95             :    235.3 us
+latency p99             :   1272.1 us
+latency p999            :   8137.6 us
+latency max             : 169509.6 us
+---------------------------------------------
+server mid-run          : VmRSS:	   28364 kB Threads:	2002 
+
+### conns=2000  repeat=3/3 ###
+2000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 2000 / 2000
+connect phase           : 3211.9 ms  (623 conns/s)
+requests (measured)     : 453362
+errors / drops          : 0
+measure window          : 10 s   (total run 16.4 s)
+throughput              : 45336 req/s
+latency p50             :     31.6 us
+latency p95             :    205.7 us
+latency p99             :    853.5 us
+latency p999            :   6334.2 us
+latency max             :  92488.0 us
+---------------------------------------------
+server mid-run          : VmRSS:	   28168 kB Threads:	2002 
+
+### conns=4000  repeat=1/3 ###
+4000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 4000 / 4000
+connect phase           : 6486.0 ms  (617 conns/s)
+requests (measured)     : 337117
+errors / drops          : 0
+measure window          : 10 s   (total run 19.9 s)
+throughput              : 33712 req/s
+latency p50             :     34.1 us
+latency p95             :    283.6 us
+latency p99             :   1702.1 us
+latency p999            :   8000.0 us
+latency max             :  66763.1 us
+---------------------------------------------
+server mid-run          : VmRSS:	   47828 kB Threads:	3584 
+
+### conns=4000  repeat=2/3 ###
+4000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 4000 / 4000
+connect phase           : 6651.1 ms  (601 conns/s)
+requests (measured)     : 419416
+errors / drops          : 0
+measure window          : 10 s   (total run 20.0 s)
+throughput              : 41942 req/s
+latency p50             :     33.8 us
+latency p95             :    231.3 us
+latency p99             :    971.7 us
+latency p999            :   6040.5 us
+latency max             :  79928.4 us
+---------------------------------------------
+server mid-run          : VmRSS:	   47024 kB Threads:	3510 
+
+### conns=4000  repeat=3/3 ###
+4000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 4000 / 4000
+connect phase           : 6465.2 ms  (619 conns/s)
+requests (measured)     : 364503
+errors / drops          : 0
+measure window          : 10 s   (total run 20.0 s)
+throughput              : 36450 req/s
+latency p50             :     34.4 us
+latency p95             :    276.8 us
+latency p99             :   1385.8 us
+latency p999            :   6364.0 us
+latency max             : 142115.8 us
+---------------------------------------------
+server mid-run          : VmRSS:	   48296 kB Threads:	3616 
+
+### conns=6000  repeat=1/3 ###
+6000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 6000 / 6000
+connect phase           : 10693.2 ms  (561 conns/s)
+requests (measured)     : 254030
+errors / drops          : 0
+measure window          : 10 s   (total run 24.7 s)
+throughput              : 25403 req/s
+latency p50             :     37.0 us
+latency p95             :    407.0 us
+latency p99             :   2370.0 us
+latency p999            :   7249.9 us
+latency max             : 118503.6 us
+---------------------------------------------
+server mid-run          : VmRSS:	   48800 kB Threads:	3641 
+
+### conns=6000  repeat=2/3 ###
+6000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 6000 / 6000
+connect phase           : 10793.8 ms  (556 conns/s)
+requests (measured)     : 377269
+errors / drops          : 0
+measure window          : 10 s   (total run 24.9 s)
+throughput              : 37727 req/s
+latency p50             :     33.9 us
+latency p95             :    276.8 us
+latency p99             :   1271.7 us
+latency p999            :   6338.0 us
+latency max             :  85928.5 us
+---------------------------------------------
+server mid-run          : VmRSS:	   49336 kB Threads:	3648 
+
+### conns=6000  repeat=3/3 ###
+6000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 6000 / 6000
+connect phase           : 10426.7 ms  (575 conns/s)
+requests (measured)     : 406857
+errors / drops          : 0
+measure window          : 10 s   (total run 24.3 s)
+throughput              : 40686 req/s
+latency p50             :     33.9 us
+latency p95             :    251.8 us
+latency p99             :   1072.3 us
+latency p999            :   5993.5 us
+latency max             : 116000.3 us
+---------------------------------------------
+server mid-run          : VmRSS:	   45524 kB Threads:	3320 
+
+done -> ladder_naive_server_20260801_213657.log
