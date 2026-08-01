@@ -120,7 +120,7 @@ int main(int argc, char** argv) {
 
     // Backlog = how many completed-handshake connections the kernel will
     // queue before we accept() them. Capped by net.core.somaxconn.
-    if (::listen(listen_fd, 512) < 0) { std::perror("listen"); return 1; }
+    if (::listen(listen_fd, 4096) < 0) { std::perror("listen"); return 1; }
 
     std::fprintf(stderr, "[naive] thread-per-connection server on port %d\n", port);
     std::thread(stats_loop).detach();

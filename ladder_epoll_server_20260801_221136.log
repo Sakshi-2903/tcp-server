@@ -1,0 +1,171 @@
+===============================================
+ladder: epoll_server (pid 88818)   Sat Aug  1 22:11:36 UTC 2026
+kernel: 6.10.14-linuxkit  nproc: 4
+ulimit -n: 65535   ulimit -s: 1024
+warmup 3s, measure 10s, 4 client threads,
+64B payload, 3 repeats, rungs: 2000 4000 6000
+===============================================
+
+### conns=2000  repeat=1/3 ###
+2000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 2000 / 2000
+connect phase           : 485.4 ms  (4121 conns/s)
+requests (measured)     : 60546
+errors / drops          : 0
+measure window          : 10 s   (total run 13.6 s)
+throughput              : 6055 req/s
+latency p50             :    297.6 us
+latency p95             :   1267.9 us
+latency p99             :  10242.5 us
+latency p999            :  33531.2 us
+latency max             : 288258.2 us
+---------------------------------------------
+server peak             : peak threads=1  peak VmRSS=3704 kB (3.6 MB)  peak VmSize=6624 kB (0.01 GB)
+
+### conns=2000  repeat=2/3 ###
+2000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 2000 / 2000
+connect phase           : 118.1 ms  (16941 conns/s)
+requests (measured)     : 85130
+errors / drops          : 0
+measure window          : 10 s   (total run 13.1 s)
+throughput              : 8513 req/s
+latency p50             :    263.9 us
+latency p95             :    843.0 us
+latency p99             :   4148.2 us
+latency p999            :  24416.7 us
+latency max             : 145722.5 us
+---------------------------------------------
+server peak             : peak threads=1  peak VmRSS=3704 kB (3.6 MB)  peak VmSize=6624 kB (0.01 GB)
+
+### conns=2000  repeat=3/3 ###
+2000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 2000 / 2000
+connect phase           : 120.4 ms  (16617 conns/s)
+requests (measured)     : 92392
+errors / drops          : 0
+measure window          : 10 s   (total run 13.3 s)
+throughput              : 9239 req/s
+latency p50             :    265.9 us
+latency p95             :    642.6 us
+latency p99             :   2524.1 us
+latency p999            :  23858.2 us
+latency max             : 364428.1 us
+---------------------------------------------
+server peak             : peak threads=1  peak VmRSS=3704 kB (3.6 MB)  peak VmSize=6624 kB (0.01 GB)
+
+### conns=4000  repeat=1/3 ###
+4000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 4000 / 4000
+connect phase           : 184.8 ms  (21645 conns/s)
+requests (measured)     : 76859
+errors / drops          : 0
+measure window          : 10 s   (total run 13.2 s)
+throughput              : 7686 req/s
+latency p50             :    274.9 us
+latency p95             :   1125.0 us
+latency p99             :   5748.9 us
+latency p999            :  25666.1 us
+latency max             : 106139.4 us
+---------------------------------------------
+server peak             : peak threads=1  peak VmRSS=3960 kB (3.9 MB)  peak VmSize=7020 kB (0.01 GB)
+
+### conns=4000  repeat=2/3 ###
+4000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 4000 / 4000
+connect phase           : 132.1 ms  (30271 conns/s)
+requests (measured)     : 119836
+errors / drops          : 0
+measure window          : 10 s   (total run 13.2 s)
+throughput              : 11984 req/s
+latency p50             :    269.3 us
+latency p95             :    535.7 us
+latency p99             :   1397.2 us
+latency p999            :   7344.1 us
+latency max             : 215736.3 us
+---------------------------------------------
+server peak             : peak threads=1  peak VmRSS=3960 kB (3.9 MB)  peak VmSize=7020 kB (0.01 GB)
+
+### conns=4000  repeat=3/3 ###
+4000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 4000 / 4000
+connect phase           : 156.9 ms  (25497 conns/s)
+requests (measured)     : 130442
+errors / drops          : 0
+measure window          : 10 s   (total run 13.2 s)
+throughput              : 13044 req/s
+latency p50             :    268.7 us
+latency p95             :    481.0 us
+latency p99             :   1156.6 us
+latency p999            :   5056.9 us
+latency max             :  92177.6 us
+---------------------------------------------
+server peak             : peak threads=1  peak VmRSS=3960 kB (3.9 MB)  peak VmSize=7020 kB (0.01 GB)
+
+### conns=6000  repeat=1/3 ###
+6000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 6000 / 6000
+connect phase           : 187.4 ms  (32019 conns/s)
+requests (measured)     : 96643
+errors / drops          : 0
+measure window          : 10 s   (total run 13.3 s)
+throughput              : 9664 req/s
+latency p50             :    274.3 us
+latency p95             :    619.6 us
+latency p99             :   2792.9 us
+latency p999            :  19065.5 us
+latency max             : 211884.1 us
+---------------------------------------------
+server peak             : peak threads=1  peak VmRSS=4344 kB (4.2 MB)  peak VmSize=7284 kB (0.01 GB)
+
+### conns=6000  repeat=2/3 ###
+6000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 6000 / 6000
+connect phase           : 756.7 ms  (7929 conns/s)
+requests (measured)     : 101472
+errors / drops          : 0
+measure window          : 10 s   (total run 14.0 s)
+throughput              : 10147 req/s
+latency p50             :    267.4 us
+latency p95             :    588.3 us
+latency p99             :   2439.3 us
+latency p999            :  16140.6 us
+latency max             : 172397.8 us
+---------------------------------------------
+server peak             : peak threads=1  peak VmRSS=4344 kB (4.2 MB)  peak VmSize=7284 kB (0.01 GB)
+
+### conns=6000  repeat=3/3 ###
+6000 conns / 4 threads -> 127.0.0.1:9000 | warmup 3s, measure 10s, 64B
+
+--- results ---------------------------------
+connections established : 6000 / 6000
+connect phase           : 184.6 ms  (32508 conns/s)
+requests (measured)     : 126865
+errors / drops          : 0
+measure window          : 10 s   (total run 13.2 s)
+throughput              : 12686 req/s
+latency p50             :    263.5 us
+latency p95             :    475.7 us
+latency p99             :   1246.5 us
+latency p999            :   5835.2 us
+latency max             : 223801.2 us
+---------------------------------------------
+server peak             : peak threads=1  peak VmRSS=4344 kB (4.2 MB)  peak VmSize=7284 kB (0.01 GB)
+
+done -> ladder_epoll_server_20260801_221136.log

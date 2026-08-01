@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 -g -Wall -Wextra CMakeFiles/epoll_server.dir/src/epoll_server.cpp.o -o epoll_server 

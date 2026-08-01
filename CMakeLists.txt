@@ -17,3 +17,6 @@ target_link_libraries(naive_server PRIVATE Threads::Threads)
 
 add_executable(bench_client src/bench_client.cpp)
 target_link_libraries(bench_client PRIVATE Threads::Threads)
+
+add_executable(epoll_server src/epoll_server.cpp)
+target_link_libraries(epoll_server PRIVATE Threads::Threads)

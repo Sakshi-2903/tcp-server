@@ -142,6 +142,19 @@ bench_client/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/bench_client.dir/build.make CMakeFiles/bench_client.dir/build
 .PHONY : bench_client/fast
 
+#=============================================================================
+# Target rules for targets named epoll_server
+
+# Build rule for target.
+epoll_server: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 epoll_server
+.PHONY : epoll_server
+
+# fast build rule for target.
+epoll_server/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/epoll_server.dir/build.make CMakeFiles/epoll_server.dir/build
+.PHONY : epoll_server/fast
+
 src/bench_client.o: src/bench_client.cpp.o
 .PHONY : src/bench_client.o
 
@@ -165,6 +178,30 @@ src/bench_client.s: src/bench_client.cpp.s
 src/bench_client.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/bench_client.dir/build.make CMakeFiles/bench_client.dir/src/bench_client.cpp.s
 .PHONY : src/bench_client.cpp.s
+
+src/epoll_server.o: src/epoll_server.cpp.o
+.PHONY : src/epoll_server.o
+
+# target to build an object file
+src/epoll_server.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/epoll_server.dir/build.make CMakeFiles/epoll_server.dir/src/epoll_server.cpp.o
+.PHONY : src/epoll_server.cpp.o
+
+src/epoll_server.i: src/epoll_server.cpp.i
+.PHONY : src/epoll_server.i
+
+# target to preprocess a source file
+src/epoll_server.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/epoll_server.dir/build.make CMakeFiles/epoll_server.dir/src/epoll_server.cpp.i
+.PHONY : src/epoll_server.cpp.i
+
+src/epoll_server.s: src/epoll_server.cpp.s
+.PHONY : src/epoll_server.s
+
+# target to generate assembly for a file
+src/epoll_server.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/epoll_server.dir/build.make CMakeFiles/epoll_server.dir/src/epoll_server.cpp.s
+.PHONY : src/epoll_server.cpp.s
 
 src/naive_server.o: src/naive_server.cpp.o
 .PHONY : src/naive_server.o
@@ -199,10 +236,14 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... bench_client"
+	@echo "... epoll_server"
 	@echo "... naive_server"
 	@echo "... src/bench_client.o"
 	@echo "... src/bench_client.i"
 	@echo "... src/bench_client.s"
+	@echo "... src/epoll_server.o"
+	@echo "... src/epoll_server.i"
+	@echo "... src/epoll_server.s"
 	@echo "... src/naive_server.o"
 	@echo "... src/naive_server.i"
 	@echo "... src/naive_server.s"
